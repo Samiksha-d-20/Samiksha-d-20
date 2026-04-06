@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi, I'm Samiksha Desai
 
-<!--
-**Samiksha-d-20/Samiksha-d-20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer (MERN Stack)
+Computer Science (AI & ML) Student
 
-Here are some ideas to get you started:
+Tech Stack:
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- HTML
+- CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+Currently Working On:
+- MERN Stack Projects
+- Backend Development
+
+Projects:
+- Notes API (Node.js, Express, MongoDB)
+
+
+Connect with me:
+LinkedIn: linkedin.com/in/samikshadesai20
